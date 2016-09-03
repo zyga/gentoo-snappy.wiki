@@ -1,0 +1,3 @@
+As designed, `=sys-apps/snap-confine-1.0.40` installed on Gentoo linux-4.4.6-gentoo kernel running systemd without errors on 2-Sep-2016.
+
+Next, I will have to fork and modify [snapd-gentoo](https://github.com/zyga/snapd-gentoo) into the main repository with the correct metadata and file structure.
