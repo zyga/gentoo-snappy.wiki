@@ -6,4 +6,4 @@ Next, I will have to fork and modify [snapd-gentoo](https://github.com/zyga/snap
 
 Imported snapd-gentoo into this repository as category app-emulation.  Unable to generate manifest file for ebuild using repoman:  
 
-https://pastebin.com/raw/tb9x9nk1
+[pastebin error output](https://pastebin.com/raw/tb9x9nk1)
